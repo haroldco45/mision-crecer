@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-11-28T14:01:36.238Z",
+  "revisado": "2026-11-28T21:51:01.864Z",
   "noticias": [
     {
       "titulo": "Restrepo presenta el Plan Destrabe y la meta de crecer al 6%",
@@ -7,7 +7,24 @@
       "fuente": "abceconomia.co",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-11-28T11:10:28.000Z"
+      "fecha": "2026-11-28T11:10:28.000Z",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El presidente está en una tarea admirable, sin seguridad no hay crecimiento: Restrepo",
+      "link": "https://www.msn.com/es-co/noticias/politica/el-presidente-est%C3%A1-en-una-tarea-admirable-sin-seguridad-no-hay-crecimiento-restrepo/ar-AA2irrsP",
+      "fuente": "Msn",
+      "imagen": "http://www.bing.com/th?id=ONUT.iykNrGyk8zZjef3wAlBeZw&pid=News",
+      "resumen": "El vicepresidente José Manuel Restrepo adelanta una visita a la ciudad de Cartagena en el marco de la Misión Crecer.",
+      "fecha": "2026-11-28T10:05:00.000Z"
+    },
+    {
+      "titulo": "El vicepresidente Restrepo impulsa la Misión Crecer en Cartagena para fortalecer seguridad y desarrollo económico",
+      "link": "https://www.pulzo.com/economia/mision-crecer-en-cartagena-vicepresidente-restrepo-destaca-seguridad-y-desarrollo-economico-en-colombia-PP5367089A",
+      "fuente": "Pulzo",
+      "imagen": "http://www.bing.com/th?id=ONUT.l121M7-wr63O0D_xa1feCQ&pid=News",
+      "resumen": "El vicepresidente Restrepo impulsa la Misión Crecer en Cartagena, priorizando seguridad y colaboración para atraer inversión y fomentar empleo.",
+      "fecha": "2026-11-28T05:15:00.000Z"
     },
     {
       "titulo": "Plan del Gobierno para crecer al 6 %: así se invertirán $288 billones en transporte",
@@ -905,6 +922,14 @@
       "sinFoto": true
     },
     {
+      "titulo": "Milagro Week en Nueva York: anuncian inversiones y alianzas para fortalecer el sistema de salud colombiano",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWjNOMnVJSW9YQi1kTGE4dzdGWFlhY014cXFkVG9qakdZam8td0hFVllSRzM5NHNjb05tMllBZ3ZQQ3VkMjJ6X2ZjdkdjMFFuZngxUndfcGJITDczc2lpX1JhMTRDRER6VkppY2VLZEh3Z1dFejdxWHFKRW9sdTYyaUVTbHdTUUlMd3YyV2FYb2Z6RVBQdnp2Vm52SUpkZFlXYzMtaXFBSm40SE52eTUtV3ZxYk9VVDlPd25R?oc=5",
+      "fuente": "La Patria",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-11-19T00:31:10.000Z"
+    },
+    {
       "titulo": "La Guajira presentó en Milagro Week su proyecto para entrar a la industria espacial: busca lanzar cohetes y satélites desde Puerto Bolívar",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNm05dTVoejN3U1pMOVZFbF9CX3JIZFZibEJTQU5ySUZZNjBaWEZCRktrcmI3V3UtMTNsRUhhTUl2WGlub0F5b1c1eFhVclNSSzZKQkxSSG5uQ19PY3N4aXZreWRUNmNWRzRlcGttaEwyd3hTLWRFaGxlQng1dU5Id2F5Rlo5ZUxBNzdQZElEclBfcHQ4N3hmOVdKaW1ESklHUHVGOGlJNXB1S1dRN3huRzNoU1lRZHpTU194ZjBZV2xJTzJKVm9tYlowOHg4MC1mTmhwTERwOEJkcXR2TVktRmZ2bkJoV0diNUhSYTRsYU5QNXhQWHZHdGdGeWdvSWRXcnpFNE15VmNkeUJCYThZ0gGqAkFVX3lxTFAyOHRKa0Q1dU9pczFLVV9Bb0VwSWJGYkhURlVURnpBTkFhUHlGaGoyMGFzYmpsWWFxMzhpd2NzaTA4X1NleERQM1hRSjJwNEs0Z0JGYUhKN1VSZGE4SWdZbDJ4SE1DRURDbXBieFNSQnZFdGhDdDlNblNVcXpMN2doT2lwdjBNaGVFMlNMMWd2Q1hxWVRfMm4wdmoza1o4VkgzYzVmUGJLd0JSLVljMHBnV1J1U0d4ck5zVEFaWm9DQm9NRlpIaUpXTU1tLU9kb1JDVWN4ZHhWSHo0dmxEYnlqdXdDLTFnb0FxeUFLaE5QNVIyWHZqM21aeUlLOHJwSHY3S29YaHhpaFlBR182RXc3ZmdzaE9qUVBYUFRlNTVnUmRjckFjbHBmQVE?oc=5",
       "fuente": "Infobae",
@@ -996,32 +1021,6 @@
       "imagen": "",
       "resumen": "",
       "fecha": "2026-11-18T21:34:34.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Milagro Week cierra con US$43.205 millones en compromisos de inversión",
-      "link": "https://abceconomia.co/2026/11/19/milagro-week-43205-millones-inversion-nueva-york/",
-      "fuente": "Abceconomia",
-      "imagen": "http://www.bing.com/th?id=ONUT._1SR1TCfBp3HhCwZR05cZw&pid=News",
-      "resumen": "La Milagro Week cerró con compromisos por US$43.205 millones, más del doble de la meta. Van a 11 sectores y 24 departamentos.",
-      "fecha": "2026-11-18T21:29:00.000Z"
-    },
-    {
-      "titulo": "Balance Milagro Week en Nueva York: Proyectos de inversión que han sido confirmados",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlBILWVZNHdxUW9MQlpjNVRXY2hWX1FZa3l1c3Y1QVY4ZlNYYkNZelpTZWxDY2Q1OGk5UUgyWVpNMmVwMlZCcmZUdEFvY0tpWm5XeGVjVDUtQkhRTk1STGU3azJ2SG9xX0s2TENOeVJzMk9pZVJPbko2ajJNc3Z6b1NKZWlGVGdzemNXaEFCT3QxUlBBdFlkSU5XV2hfUUpaSDg0bllfZXpKaW9UUUFwZFFiWXFFMVQyaWg1adIBwgFBVV95cUxOY1llS21zMU5wZDFnLTI0bnVfLWFsaDJ4V3FxRHZpSnlxTzVWck9FQ1RBVVprMzhaWl9tbmJaZVZQWVRaVVp6SEkyRDJBajQxM1NyWFl1dk9kbjRuYjVGQWxmUzBYMWd5SkNEdDRuZXY4N0o0eWR1SkVudFNlYmlpbkk4RThXb2h3S3RnRFhmamUwNTlRWENJVllZZVg1ZGJ0YVNDZFkzWmFXdnhlZ3lwd0w2dkpDWnZrdXdHM2pSTE9kdw?oc=5",
-      "fuente": "Canal 1 En vivo",
-      "imagen": "http://www.bing.com/th?id=ONUT.FahCUUpauEeQXiHAc6VGnw&pid=News",
-      "resumen": "",
-      "fecha": "2026-11-18T21:21:53.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Milagro Week dobló la meta y alcanzó inversiones por US$43.205 millones",
-      "link": "https://www.msn.com/es-co/noticias/otras/milagro-week-dobl%C3%B3-la-meta-y-alcanz%C3%B3-inversiones-por-us-43205-millones/ar-AA2hKwQl",
-      "fuente": "Msn",
-      "imagen": "http://www.bing.com/th?id=ONUT.oby0t3VdRP-zXuIhezN9DQ&pid=News",
-      "resumen": "Transferport, Avianca, AngloGold Ashanti y Parex Resources encabezan los anuncios de las empresas; la próxima edición de la rueda de negocios será en Madrid ...",
-      "fecha": "2026-11-18T21:01:23.000Z",
       "sinFoto": true
     }
   ]
