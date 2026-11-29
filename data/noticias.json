@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-11-29T11:46:33.542Z",
+  "revisado": "2026-11-29T20:21:26.726Z",
   "noticias": [
     {
       "titulo": "Restrepo presenta el Plan Destrabe y la meta de crecer al 6%",
@@ -76,6 +76,14 @@
       "imagen": "http://www.bing.com/th?id=ONUT.OLO4PXYvibt3FGKQ-thtDA&pid=News",
       "resumen": "José Manuel Restrepo defendió los anuncios de inversión y aseguró que el Gobierno consiguió los recursos para financiar varios proyectos.",
       "fecha": "2026-11-27T13:27:00.000Z"
+    },
+    {
+      "titulo": "La Milagro Week confirma que Colombia está de regreso",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1VvM3dfZ09sSkdqRXR4ekYzZFFaUl84SnVVQzdtaGlhYjZ0dFMweDZEWElWeVdlMmUyQjhSZTRHcXA5eUt5QjROcTFjZDhwODNpWk9xWExodTB6MHVGWE1QTElGaGVBejZLTl9SWkN4RkQxYzQ0Zjl6a1hMLUQ5cUdHcHNXLWI1RUtQelNtTk5Ed0Z2NXFmbVZ0QXJnRnpKVFJoS2ExVlJUZk80TWVqR3llZnh1UQ?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-11-27T05:05:09.000Z"
     },
     {
       "titulo": "El Editorial | La Milagro Week confirma que Colombia está de regreso",
@@ -832,7 +840,8 @@
       "fuente": "LaRepublica.co",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-11-19T05:01:23.000Z"
+      "fecha": "2026-11-19T05:01:23.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Milagro Week para Montería y Corozal",
@@ -1013,14 +1022,6 @@
       "resumen": "",
       "fecha": "2026-11-18T22:30:41.000Z",
       "sinFoto": true
-    },
-    {
-      "titulo": "De La Espriella respalda a Restrepo tras la Milagro Week: «Es un motor fundamental de la Patria Milagro»",
-      "link": "https://www.minuto30.com/de-la-espriella-respalda-a-restrepo-tras-la-milagro-week-es-un-motor-fundamental-de-la-patria-milagro/1732052/",
-      "fuente": "Minuto30",
-      "imagen": "http://www.bing.com/th?id=ONUT.soH0kY5nGCsPQ5QtEoS35g&pid=News",
-      "resumen": "El presidente De La Espriella aseguró que el vicepresidente Restrepo «ha sido una bendición» para Colombia, tras el cierre de la Milagro Week en Nueva York.",
-      "fecha": "2026-11-18T22:26:00.000Z"
     }
   ]
 }
