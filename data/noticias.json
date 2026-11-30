@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-11-29T20:21:26.726Z",
+  "revisado": "2026-11-30T02:08:36.992Z",
   "noticias": [
     {
       "titulo": "Restrepo presenta el Plan Destrabe y la meta de crecer al 6%",
@@ -83,7 +83,8 @@
       "fuente": "ELHERALDO.CO",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-11-27T05:05:09.000Z"
+      "fecha": "2026-11-27T05:05:09.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "El Editorial | La Milagro Week confirma que Colombia está de regreso",
@@ -209,6 +210,15 @@
       "imagen": "http://www.bing.com/th?id=ONUT.u-zkDZ9JLv04SHLDU5hrHQ&pid=News",
       "resumen": "",
       "fecha": "2026-11-24T21:23:46.000Z"
+    },
+    {
+      "titulo": "Estos proyectos presentaron Medellín y Antioquia en el Milagro Week -",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmZrdGdhX3lxUkFnQnVubzJJWFNuWGF3b0oybDdjVEpEMkdnTDBpbWcyeGxfQWZiblZCSV9UZjU3VDgtdWpEdXVzTHoxaDJoczVWa09ta1BHZWJaWjFEaXZtLUtQUndNb3Z0NkxwQUgyN1FvdzNxS3BlYk5jRGFPZ0xGMlRIYjE4Y3VKeDE4cW5uZw?oc=5",
+      "fuente": "juanpaz.net",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-11-24T19:50:14.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Puerto Progreso captó interés de inversión por más de US$2.200 millones en Milagro Week",
@@ -766,6 +776,14 @@
       "fecha": "2026-11-19T12:10:17.000Z"
     },
     {
+      "titulo": "Milagro Week cierra con US$43.205 millones en compromisos de inversión",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakF6TVZQbm85SlBpclk5bC1lQ2E0UEZmVnRUbUZXOHhRdEw5aVk4MEtpNTJWQmRUWDlheXRxVmxTRm9rdTVsYnRqRF9LcDNZb0t2UUswdzkwaVQ2NVBiQlRUS0dBczBQSGhrTzdyTTVGSHc3ZTRiWWFEOHFyOWJVWFRZeXc0bFZSd1pB?oc=5",
+      "fuente": "ABC Economía",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-11-19T11:56:05.000Z"
+    },
+    {
       "titulo": "\"Ha sido una bendición\": elogios de De La Espriella a José Manuel Restrepo por la Milagro Week",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQajBKb0FkNFo5TUp6TFR0Nk9UWnB1WVhUOGlEdnhlRkktMDloa1AxZ3RkNGluXzEyVUpvSnIxcG5CV2l3NkdsMWhWNl9UUHZ1QWgxNkN6MEx5ckR1MnUtZjRqWlh2LW1WR1RPemQwTW5JWDRVRk5vQVhLVW5TaTBHcU9YT0MyT3hadS0teC1XSVpCemN4NnJnaTFmMnlFNGI2VWlMNlZYSdIBrAFBVV95cUxObDZOLWMya0pOVjZBeWlYTFJHWGZkMV8yVmp5ZXZGZm5wZjBEOXdEb2EtSVctYWdOTkU5d0xndzNERHBZMmZzdDl0cjFzQUF5R0xvcnc1aC1EcHM1YTNzeFRqU1R0LUZ0VXVQUEgydU1rUzVVNXhPQkJUc3hMOFVlSHdSNk94UTZ0d3BEWDhhQnhrbTdGazVpamFfRkQ1STQ0QU5Pd0tmdjI0cncx?oc=5",
       "fuente": "Pulzo",
@@ -1004,23 +1022,6 @@
       "imagen": "",
       "resumen": "",
       "fecha": "2026-11-18T23:28:00.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Restrepo cierra la Milagro Week con US$43.200 millones y De La Espriella lo llama «una bendición»",
-      "link": "https://www.cablenoticias.com/noticias/milagro-week-nueva-york-jose-manuel-restrepo-43200-millones-inversion",
-      "fuente": "Cablenoticias",
-      "imagen": "http://www.bing.com/th?id=ONUT.JkYnhC71wpmvUARq5gR7Mw&pid=News",
-      "resumen": "El vicepresidente José Manuel Restrepo cerró la Milagro Week en Nueva York con US$43.200 millones en anuncios de inversión. Así respondió De La Espriella.",
-      "fecha": "2026-11-18T23:22:00.000Z"
-    },
-    {
-      "titulo": "La ‘Milagro Week’ reúne anuncios por más de 35.500 millones de dólares para Colombia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDhldnVHQ3U3UmNoTWtlZHJfbE5PbnJZZXo0Y0RYcktPdExJalJER1A1MW85N2ExXzd0M05ra0JuN0ZKenhrSFVURTQ3Q3dxOExRRzFMdUt5cGpoa1dpVzZvakkybGxiWHduWXNUaHJuZnBrRGVyeS1DX0VQZTE4WThZWjBQa01XdXVtdnJlZVp5OFpnN3NtQkh0TTJncTAtWjIwdTlROA?oc=5",
-      "fuente": "HolaNews",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-18T22:30:41.000Z",
       "sinFoto": true
     }
   ]
