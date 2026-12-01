@@ -1,6 +1,14 @@
 {
-  "revisado": "2026-12-01T02:59:39.265Z",
+  "revisado": "2026-12-01T20:52:53.658Z",
   "noticias": [
+    {
+      "titulo": "En defensa de Milagro Week",
+      "link": "https://laopinion.co/columnistas/en-defensa-de-milagro-week",
+      "fuente": "Laopinion",
+      "imagen": "http://www.bing.com/th?id=ONUT.gfetQyuIoDWVhCgEXH_Lkw&pid=News",
+      "resumen": "Nada de esto desmerece la Milagro Week; al contrario, obliga a convertirla en política permanente. Propongo un tablero público trimestral que detalle, por proyecto, la inversión nueva, el origen de ...",
+      "fecha": "2026-11-30T20:00:00.000Z"
+    },
     {
       "titulo": "Críticas a la Milagro Week: inversiones, tierras y proyectos mineros generan dudas; esto responde el Gobierno",
       "link": "https://www.elcolombiano.com/negocios/milagro-week-criticas-inversiones-proyectos-IA44220954",
@@ -1015,14 +1023,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.Nj_bnXWaTTnl_Yi_hdKrVw&pid=News",
       "resumen": "Siga el minuto a minuto sobre la estrategia de inversión extranjera promovida por el Gobierno nacional en Estados Unidos.",
       "fecha": "2026-11-18T23:51:04.000Z"
-    },
-    {
-      "titulo": "Más de 55.000 empleos potenciales: lo que dejó la Milagro Week de Nueva York",
-      "link": "https://cwmas.com.co/poder/2026/11/19/milagro-week-nueva-york-inversion/",
-      "fuente": "Cwmas",
-      "imagen": "http://www.bing.com/th?id=ONUT.RZymbyyKlHhCqcaZTjKj_A&pid=News",
-      "resumen": "El Gobierno dice que duplicó su meta: 11 sectores, 24 departamentos y Bogotá, con potencial de más de 55.000 empleos.",
-      "fecha": "2026-11-18T23:44:00.000Z"
     }
   ]
 }
