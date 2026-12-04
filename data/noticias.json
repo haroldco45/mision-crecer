@@ -1,6 +1,23 @@
 {
-  "revisado": "2026-12-03T18:42:59.681Z",
+  "revisado": "2026-12-04T09:53:39.668Z",
   "noticias": [
+    {
+      "titulo": "Misión crecer: menos impuestos, más empleo y mayor seguridad - EL INFORMADOR",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVjY2UVk1Y01BRUZCc3FLRTdPQVdTSzdyTWpfT0xLaGVOSWtaX0FmZV9HMlVxUmFtZjRabHFpU2IwekFZajNjYmoyYkpyX2Ria2xkQXZIQlc0VGZOa291X2tPMm92dFdxZ3hYVV9ma2JWZjNTYzRMTURqS2Y1WTVvYzlzWXJkVXJTOUs0aWlHelB2YUtPdjhCYUFKZzBIU2pwWjdKQTZYcGlJanJiem5ObkxXWElGQlRrZGR6cUJSYVdHY3p4RDlMTnZwZWRxUGQyMEtFRQ?oc=5",
+      "fuente": "EL INFORMADOR - Santa Marta, Colombia",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-12-04T05:00:00.000Z",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Luego de anuncio junto a vicepresidente en la Milagro Week, entidad entra a competir por el ahorro",
+      "link": "https://www.bluradio.com/economia/plata-pay-milagro-week-inversion-bolsillo-ultra-27-colombia-rs15",
+      "fuente": "Bluradio",
+      "imagen": "http://www.bing.com/th?id=ONUT.w5PL3q5ZBicRBSLycg_jNQ&pid=News",
+      "resumen": "El producto aplica para saldos de hasta $2.700.000 COP con abonos diarios y respaldo de la Superfinanciera, materializando la expansión anunciada junto al Gobierno en EE. UU.",
+      "fecha": "2026-12-03T19:35:00.000Z"
+    },
     {
       "titulo": "El presidente De la Espriella clausura la visita de inversión de CEAPI «Colombia: Misión Crecer», que cierra con 3.773 millones de dólares en compromisos de inversión",
       "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPekNsLVQ4TW9LVUF4S0U3VUZOUlRsTldxM2RfX0NJcm9zb0JLeEpwVDlUTW1UUVdwbjZiYW5XZnlIbnNXc2NDOG9YYWdpSmpDTVRuaEJaNEU5WGRKRGpyVTBOQmQtTENFMDZtTFZtS2c4T2FkdG1pTmc0RUhLUGk3VjdDazBqaWFCWUhLRUwwZzhIUW81QzBZZ3QzTVhTVlZqcjA0SHVuMkVGbnNRS1VFZDkzTWItaTVINHhXNkpqOU05Wm9YVnRMdm9HZzVISGdsOE9PZzBYM2d5UGlFbVR3LXEzV2Y4NHd4bDEzdnYtbnBtR0NKNzhPOUVMNFZKMEpDWjZjZDRSVFFsMWhnWUVYa2VNdk5hT1ZtSTY3Ynd0RG5XUWl1MDBnTXpQYTJSMTluUy1vajFEZ2NnQQ?oc=5",
@@ -11,12 +28,22 @@
       "sinFoto": true
     },
     {
+      "titulo": "Misión crecer: menos impuestos, más empleo y mayor seguridad",
+      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/362836-mision-crecer-menos-impuestos-mas-empleo-y-mayor-seguridad",
+      "fuente": "Elinformador",
+      "imagen": "",
+      "resumen": "Quiero apartarme hoy de los temas agropecuarios que habitualmente ocupan este espacio para llamar la atención sobre una actividad que toca directamente el ...",
+      "fecha": "2026-12-03T16:00:00.000Z",
+      "sinFoto": true
+    },
+    {
       "titulo": "Milagro Week en Europa cambia de fecha",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wakRNTEhtZUg5QXZmZGZTUkdlbFF0bE9ra21IdXZaU0d4M0gwMEN5cDNNSjRFRGJDcDlDZDdyNEIyaXkwU3preHpDUzltVG1EY2xaakUzWnoxTEhsYzVnNENQSFMycDE2QzFXR2xwMURCOGtyMGJ4T29n0gF_QVVfeXFMTVRfdHl6cnRpTnZSMV9XRmtMTlRKN1pMVUo2LXNnZGVBV05qODBIUlRzMXN6QkticjlhV3NVU19rYWwyZDNuN29lUGNJMGd4RjdONUNudTVqSXFfWEIyQm4yX3lmeEMwTkV5M1VzZ2ZOOGQxRXZtQVhTMUVDdkZqaw?oc=5",
       "fuente": "Valora Analitik",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-12-03T01:50:26.000Z"
+      "fecha": "2026-12-03T01:50:26.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "#AEstaHora | El vicepresidente de la República, José Manuel Restrepo, y el gobernador del Quindío, Juan Miguel Galvis, participan en el encuentro iberoamericano de empresarios Misión Crecer, que se realiza en el Parque Panaca, en Quimbaya (Quindío).\n\nEl evento reúne a representantes del sector empresarial en un espacio de encuentro e intercambio.\n\n🎥 Andrés Sabogal",
@@ -999,30 +1026,6 @@
       "resumen": "",
       "fecha": "2026-11-19T03:32:20.000Z",
       "sinFoto": true
-    },
-    {
-      "titulo": "Milagro Week logró reunir US$43.205 millones en compromisos de inversión para Colombia: estos son los proyectos",
-      "link": "https://www.msn.com/es-co/dinero/general/milagro-week-logr%C3%B3-reunir-us-43-205-millones-en-compromisos-de-inversi%C3%B3n-para-colombia-estos-son-los-proyectos/ar-AA2hMkfs",
-      "fuente": "Msn",
-      "imagen": "http://www.bing.com/th?id=ONUT.9HCCAFIIhRUYft_TJ__I2Q&pid=News",
-      "resumen": "José Manuel Restrepo divulgó el balance, que reúne compromisos de compañías privadas y organismos multilaterales.",
-      "fecha": "2026-11-19T03:19:17.000Z"
-    },
-    {
-      "titulo": "Así le fue a Cartagena y Bolívar en Nueva York durante la Milagro Week",
-      "link": "https://www.eluniversal.com.co/cartagena/2026/11/19/asi-le-fue-a-cartagena-y-bolivar-en-nueva-york-durante-la-milagro-week/",
-      "fuente": "Eluniversal",
-      "imagen": "http://www.bing.com/th?id=ONUT.ey-HSQOHuREozEWFTAE1jQ&pid=News",
-      "resumen": "La delegación regional expuso iniciativas de infraestructura, energía y turismo ante inversionistas internacionales durante el evento en territorio estadounidense.",
-      "fecha": "2026-11-19T03:12:00.000Z"
-    },
-    {
-      "titulo": "Poderosos conglomerados y compañías con bajos ingresos: los empresarios detrás de los megaproyectos de la Milagro Week",
-      "link": "https://cambiocolombia.com/poder/articulo/2026/11/poderosos-conglomerados-y-companias-con-bajos-ingresos-los-empresarios-detras-de-los-megaproyectos-de-la-milagro-week",
-      "fuente": "Cambiocolombia",
-      "imagen": "http://www.bing.com/th?id=ONUT.fln2WXbAAmN9qbI4FHrqLw&pid=News",
-      "resumen": "Junto a Grupo Argos, en la Milagro Week aparecen sociedades sin ingresos o con patrimonio negativo detrás de proyectos por cientos de millones de dólares.",
-      "fecha": "2026-11-19T02:00:00.000Z"
     }
   ]
 }
