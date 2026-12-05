@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-05T01:40:22.342Z",
+  "revisado": "2026-12-05T10:28:57.449Z",
   "noticias": [
     {
       "titulo": "Colombia atrajo inversión con Milagro Week , pero renta corporativa subiría a 40%",
@@ -7,7 +7,8 @@
       "fuente": "LaRepublica.co",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-12-04T19:36:41.000Z"
+      "fecha": "2026-12-04T19:36:41.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Mientras Milagro Week prometió inversión, ahora De la Espriella subiría renta al 40% a empresas",
