@@ -1,6 +1,39 @@
 {
-  "revisado": "2026-12-07T08:50:35.482Z",
+  "revisado": "2026-12-07T22:42:58.535Z",
   "noticias": [
+    {
+      "titulo": "Milagro Week - El Nuevo Siglo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SMlV0M0ZiOWRKQWY4NThNUjRaT2gxQVZZNnNpcVp0OFJRZ3FfT0lYbHlOM245MjU1TUxiOVpvR3U4MkthQVVoN2hyOFU1a1ZWMTcyTkNWWjgwZVBKX2dqY28xY1ZZSmpvbWJCWGVNN2k?oc=5",
+      "fuente": "El Nuevo Siglo",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-12-07T18:46:37.000Z"
+    },
+    {
+      "titulo": "Misión Crecer 4: avances y desafíos decisivos para el campo",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xMG1uOXlHWkNFVDFKbDI1SDlQc3l4alZMR2JLcHBkdDVrTW4yYU9FZXJ4eEVIYnhGN08w?oc=5",
+      "fuente": "Howl.Link",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-12-07T14:52:12.000Z",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Milagro Week en Emiratos Árabes Unidos de 2027 ya tiene fecha; gobierno reveló expectativa de nuevas inversiones",
+      "link": "https://www.msn.com/es-co/noticias/otras/milagro-week-en-emiratos-%C3%A1rabes-unidos-de-2027-ya-tiene-fecha-gobierno-revel%C3%B3-expectativa-de-nuevas-inversiones/ar-AA2j3dtt",
+      "fuente": "Msn",
+      "imagen": "http://www.bing.com/th?id=ONUT.d9cX-ct7kKXHHBL-h-FDQA&pid=News",
+      "resumen": "Recientemente, Valora Analitik anticipó que la versión europea de esta iniciativa se hará en Madrid, durante la última semana de febrero de 2027.",
+      "fecha": "2026-12-07T08:14:00.000Z"
+    },
+    {
+      "titulo": "Milagro Week",
+      "link": "https://www.elnuevosiglo.com.co/cultura-y-sociedad/milagro-week",
+      "fuente": "Elnuevosiglo",
+      "imagen": "http://www.bing.com/th?id=ONUT.XSNzTtNL_7yCtWagiP1TkA&pid=News",
+      "resumen": "En medio de las reuniones que se hicieron en Milagro Week, la iniciativa de la vicepresidencia de Colombia con Procolombia para atraer inversionistas en Nueva York, el vicepresidente se reunió con dif ...",
+      "fecha": "2026-12-06T16:00:00.000Z"
+    },
     {
       "titulo": "Colombia atrajo inversión con Milagro Week , pero renta corporativa subiría a 40%",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUQ2a184TVhOaXdVR1ZjVTV4bnBiQTkzZ3E5eHNGRFVtM2xhVnVNTnJicnlWSnM0Mi1LYU1KQjB5ckcyM0VoTV9fSjlHZ0Z2MXlUaWxweXY4cFJkbnRNUDB5SG40OThOcTlOSUFjcUhiMU1zSlZaWkF5U1ZJdTYyZG1GeUczSG9lQ2QwbkxObEo4M2xYUVBuNWdzd3RRM0xmWEY4azNmQl85TXFrRWp4UVNXOUtfdHVjTHk3a1pRSdIBvwFBVV95cUxNZjBGeUVheDN3QWVxT0dIelZQUTBGLTF1ZDJFMk9PRlJ0QnFOR3JqakJIZk04dTEyRGU3ODVSRTJvbEpzLXh5ZXpRekF0ZVc3WEcyWFV2UnlJM2phcWt6RG8yTlVrZzE3c3ktMk1vY2M1eVpQZ3hvaC1ZNk9fd0Ftc01PRVNTMzBwS3JLQlFzUnc1NHlhQWlvSHFMekpVY1lMS0wtLVFxTHVKS09pcTFlcm90MEl0cWU1MkpVcXJWSQ?oc=5",
@@ -990,41 +1023,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.a6BtkTySEBSPkC6UjX4uyQ&pid=News",
       "resumen": "En diálogo con Mañanas Blu, el vicepresidente Restrepo detalló que el Gobierno nacional busca replicar el esquema ejecutado en Estados Unidos en otros mercados globales estratégicos. En ese sentido, d ...",
       "fecha": "2026-11-19T08:53:00.000Z"
-    },
-    {
-      "titulo": "Milagro Week logró reunir US$43.205 millones en compromisos de inversión para Colombia: estos son los proyectos",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOamlyVTliX0ptUG1RYV9TcDJlQVJxRkZQUVJMR1NFbFktbUdPbDg1SkdkOE03Z1NPTzZ6VENmVXhsZEJBYThSRkM5a1FFb0IxNmt6VW12amFDNFhFTmFoLXV0OFR6WE9zVUlReWhpVmgwekRoYVFkQXdvbHJDZE83WkF1YW1NbFF3cnpnemlBLXI1MXI3RXdMc1R4bWhmUWVReUhLcHVOb1JlUlZWSDJfSEZON0tOOGptQWNIcVR6WFdpMVU1S1kzM28zMTVBbkR3Ul9QNzJjdGotV2szMVc4RVFvdmlNbk52aUMxUHFNbDBaNXPSAfgBQVVfeXFMTVVmbzRuNkszX2xLX2pkWUFoSXZIaWw1ckQzdzU2d0MzbzdZTWlnZ1BjWjYxZERvVzVMR1ZHNzNQYWNCNThxdm5MM2kzdjJOVXpOcll5NUc4TTdsNDBOUDZsWVFmekNBRHdwZWY5NGY4QmtWZWxzUjJOdTB4OXl5aDlFN3RvWWV3ZW1oZDJ1YWVGXzRvc2hDc3ozZ2U5S2tKci1iTXVPRGZ0TXZBb3BkRHM3bmFNclBxdDdLUUI2d3VyZGZFNUVnOEx6UWlrNm1ic1NyU0JKYVdBRXJ1QzJENXV5TTVmV2ZVYXAtNjlpV2ZIQlF2UDNiajc?oc=5",
-      "fuente": "Portafolio.co",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Milagro Week dobló la meta y alcanzó inversiones por US$43.205 millones",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2RjeHJBMDZ3b0R1UUJSU1llU3Jvc2xPX2E3MDRmRzBfR3E4M2JTUVVhSkRrWDRUM2JDckFWVk5KMnhvcUhlNkVmUlFESGx2a1JGTWh0UUVGZ2xfeEh4M3pDZXdBT1lVc01kWF9wVnplZ3Z6bmlPS3ByVmlMTmk1MEw4T1FqdU9zbzk4X3E0aGlIZ3gwekF4ekprZVhDMVVuRXBOODQ5YmFWOWFiSUVSb3hTUW8zZ9IBtgFBVV95cUxOUVFTT1ZBR1Y4ZlJESDlKZG5XeTlKelNsUnQ2ci1kcXA0UEJpQVF6bFIxN2hla1k2aGdhbERKZ2FwMmpyRFg4MkRxVkxCY0E5Q29ncF9DdzZWM0Fjb29SM2pQX0cwcV9QUE9NQ29UMW5RMC0wM1pIengyOGpIcUl3QnZnNTZnUEdHaDJPalN0TTZOY3ROTkEydmJjcHhiRWo1ZzFlRmNqcm1MeDlsUlJrZHFScUZfQQ?oc=5",
-      "fuente": "LaRepublica.co",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "El Milagro Week en terrenos del Gobierno",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORG1ESHJVQmI3VUljVF9TMFNIczhocXBjd3Rjd0wtdUt2bWQ4TFVoOHB6eEpsTG5FbGFXQS0wcXJ6MFJRV0czcTRRb0dIcW5WWHY1OTM2dHF1S2swTElNZWxKTHlLekd5WE9KV0tybGRqNDVIZlktRVJ3NzNEZzhiTEVuRFJlZ3R5N2tndDdFaUFsQzN2WEM4Z9IBmAFBVV95cUxQMlpaSlY2QTBSaFlrb1VPMjJfeDdZQVRaWUJ1ei1NUE9IdTRLVm5XalpuM0tJaFdTeFhnbXA0VGt4RWVPa05VQjhYYWNDaXpRMkZ1T0Y0R2sydG16ZnBxZHlwOHVKX1QydGlyYXp2YnBPLWlJbnlnTmZhRWFCVmRkYm5wdEw1QmFMR0lOMHJVTFlmWUZYMWdoSQ?oc=5",
-      "fuente": "LaRepublica.co",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Colombia logró USD 43.200 millones en compromisos de inversión con la primera “Milagro Week”",
-      "link": "https://www.elespectador.com/politica/colombia-recibe-43-200-millones-de-dolares-en-inversion-por-milagro-week-habla-restrepo/",
-      "fuente": "Elespectador",
-      "imagen": "http://www.bing.com/th?id=ONUT.E65tnJWiy1O6MYs65SyRSg&pid=News",
-      "resumen": "El vicepresidente José Manuel Restrepo aseguró que ya hay mejor diálogo con el sector privado. Se potencian 11 sectores en 24 departamentos.",
-      "fecha": "2026-11-19T07:47:00.000Z"
     }
   ]
 }
