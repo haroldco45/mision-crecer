@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-07T22:42:58.535Z",
+  "revisado": "2026-12-08T08:06:28.142Z",
   "noticias": [
     {
       "titulo": "Milagro Week - El Nuevo Siglo",
@@ -7,7 +7,8 @@
       "fuente": "El Nuevo Siglo",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-12-07T18:46:37.000Z"
+      "fecha": "2026-12-07T18:46:37.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Misión Crecer 4: avances y desafíos decisivos para el campo",
@@ -27,6 +28,14 @@
       "fecha": "2026-12-07T08:14:00.000Z"
     },
     {
+      "titulo": "Talento bilingüe para atraer inversión: Vicepresidencia entrega 1.500 licencias de inglés con IA en Medellín",
+      "link": "https://www.msn.com/es-co/noticias/otras/talento-biling%C3%BCe-para-atraer-inversi%C3%B3n-vicepresidencia-entrega-1500-licencias-de-ingl%C3%A9s-con-ia-en-medell%C3%ADn/ar-AA2j1WnS",
+      "fuente": "Msn",
+      "imagen": "http://www.bing.com/th?id=ORMS.588e023084523aa38900e1584915d821&pid=News",
+      "resumen": "La estrategia hace parte de Misión Crecer y apunta a sectores como el turismo y los servicios del conocimiento.",
+      "fecha": "2026-12-07T05:55:00.000Z"
+    },
+    {
       "titulo": "Milagro Week",
       "link": "https://www.elnuevosiglo.com.co/cultura-y-sociedad/milagro-week",
       "fuente": "Elnuevosiglo",
@@ -38,7 +47,7 @@
       "titulo": "Colombia atrajo inversión con Milagro Week , pero renta corporativa subiría a 40%",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUQ2a184TVhOaXdVR1ZjVTV4bnBiQTkzZ3E5eHNGRFVtM2xhVnVNTnJicnlWSnM0Mi1LYU1KQjB5ckcyM0VoTV9fSjlHZ0Z2MXlUaWxweXY4cFJkbnRNUDB5SG40OThOcTlOSUFjcUhiMU1zSlZaWkF5U1ZJdTYyZG1GeUczSG9lQ2QwbkxObEo4M2xYUVBuNWdzd3RRM0xmWEY4azNmQl85TXFrRWp4UVNXOUtfdHVjTHk3a1pRSdIBvwFBVV95cUxNZjBGeUVheDN3QWVxT0dIelZQUTBGLTF1ZDJFMk9PRlJ0QnFOR3JqakJIZk04dTEyRGU3ODVSRTJvbEpzLXh5ZXpRekF0ZVc3WEcyWFV2UnlJM2phcWt6RG8yTlVrZzE3c3ktMk1vY2M1eVpQZ3hvaC1ZNk9fd0Ftc01PRVNTMzBwS3JLQlFzUnc1NHlhQWlvSHFMekpVY1lMS0wtLVFxTHVKS09pcTFlcm90MEl0cWU1MkpVcXJWSQ?oc=5",
       "fuente": "LaRepublica.co",
-      "imagen": "",
+      "imagen": "http://www.bing.com/th?id=ONUT.P2_tCupS17dgREIC7688vg&pid=News",
       "resumen": "",
       "fecha": "2026-12-04T19:36:41.000Z",
       "sinFoto": true
@@ -1015,14 +1024,6 @@
       "resumen": "",
       "fecha": "2026-11-19T09:16:12.000Z",
       "sinFoto": true
-    },
-    {
-      "titulo": "Vienen más Milagro Week: vicepresidente anuncia que próximas ediciones serán en Europa y Asia",
-      "link": "https://www.bluradio.com/economia/vienen-mas-milagro-week-vicepresidente-anuncia-que-proximas-ediciones-seran-en-europa-y-asia-pr30",
-      "fuente": "Bluradio",
-      "imagen": "http://www.bing.com/th?id=ONUT.a6BtkTySEBSPkC6UjX4uyQ&pid=News",
-      "resumen": "En diálogo con Mañanas Blu, el vicepresidente Restrepo detalló que el Gobierno nacional busca replicar el esquema ejecutado en Estados Unidos en otros mercados globales estratégicos. En ese sentido, d ...",
-      "fecha": "2026-11-19T08:53:00.000Z"
     }
   ]
 }
