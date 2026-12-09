@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-09T05:29:27.221Z",
+  "revisado": "2026-12-09T19:22:13.262Z",
   "noticias": [
     {
       "titulo": "Milagro Week - El Nuevo Siglo",
@@ -111,6 +111,14 @@
       "resumen": "",
       "fecha": "2026-12-03T01:50:26.000Z",
       "sinFoto": true
+    },
+    {
+      "titulo": "Milagro Week en Madrid. Foto: Realizada con IA",
+      "link": "https://www.valoraanalitik.com/milagro-week-en-europa-cambia-de-fecha/",
+      "fuente": "Valoraanalitik",
+      "imagen": "http://www.bing.com/th?id=ONUT.xDqu0tGmQ8CeRslfoqYoNg&pid=News",
+      "resumen": "El Gobierno definió en Armenia cuándo se realizará la edición europea del encuentro, que seguirá el formato de Nueva York.",
+      "fecha": "2026-12-02T17:50:00.000Z"
     },
     {
       "titulo": "#AEstaHora | El vicepresidente de la República, José Manuel Restrepo, y el gobernador del Quindío, Juan Miguel Galvis, participan en el encuentro iberoamericano de empresarios Misión Crecer, que se realiza en el Parque Panaca, en Quimbaya (Quindío).\n\nEl evento reúne a representantes del sector empresarial en un espacio de encuentro e intercambio.\n\n🎥 Andrés Sabogal",
@@ -524,6 +532,14 @@
       "resumen": "",
       "fecha": "2026-11-22T15:00:00.000Z",
       "sinFoto": true
+    },
+    {
+      "titulo": "Milagro Week en Nueva York: Colombia atrae nuevas inversiones y alianzas para fortalecer la salud y acelerar la innovación médica",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTFd2ZDBUMWFIZ2xIM0RXUlNXbURpTWhtOEFMVU5TUV9Ra281OVp0ZFhvOXhCdGlqYTZkNWdhLUdsVW5GT0xjQVlKNWtxeENGTTU0cFJSQXdaSUdYSUZlZUwtdDFnVWZsRnZwT0NIYVRaem95cmFiZ095SzJ2YVhCY19IQkg5S3ZuRDhoUG9NTEMxT3dYTEpkeHJQWTY3X3hSRFBucnpPbmxuVlJva2VycHlXZE5MU3NDVU94dWhaNG1DRE5fb3NPZ1p4YTlTWGFLNUFsNXRNLU1PRzdYVHZoaE5XQXh6bmpzbm1lYmF2d1gybWVzQ0lPbG9sX3J4Ml9yTEJPanl4WDdNeUFZbURicm1ReU1EV0thS2w4?oc=5",
+      "fuente": "MinSalud",
+      "imagen": "",
+      "resumen": "",
+      "fecha": "2026-11-22T14:58:38.000Z"
     },
     {
       "titulo": "Milagro Week: el mundo vuelve a poner los ojos en Colombia",
@@ -1005,24 +1021,6 @@
       "imagen": "",
       "resumen": "",
       "fecha": "2026-11-19T10:21:38.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Milagro Week: sociedades con activos de pocos millones de pesos promueven megaproyectos por miles de millones",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZGp1TGVzbjktX0RUS096TS02ZC1hYndKVUR3YVVOa3Jia1hHZlZBWTJrYkV4TVE2SHpNaVB3aW9CZVEtUmltVTZtb0tHZ19aUThZS3JoVVhGaVdjSDhEWUtGcHNEWUpCaWJPWXhWZUl3bHNsM2ZwWW5TWjI5clVmbDFmWnRaNFNfUElCaGlGaWZUTkdLSUtHd016QjB5Z3pXZFV1b1ZDNnpkdThteklwYVNISjdLb2hpcWVvcnhZczFhcWlDOFBVSFhkZkk0eXlrRWVSQ3k2Mk5tZjZmNElXNGp6ZWJwamJUSk5GWlJUZGJjb0FjcHpfZlFmYw?oc=5",
-      "fuente": "CAMBIO Colombia",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T10:00:00.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Gobierno Nacional cierra la Milagro Week de Nueva York con 43.205 millones de dólares en compromisos de inversión y financiación – Radio Santa Fe 1070 a.m. Noticias de Colombia",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUkRuTWNsSi1vZnl3b0V3dW5WOFl2Zm5WaVJBR29QYU9xLVZqZ0lINklvU3c0RU80bzN6T0lvbGswZTViZkQ2VXFCemthSnZneEdxTWNHdWRPamM4bnN0UzZpdkdHdWxKSE11bTItQTdUNHpkbW1hS28tcEpTZlNIa3RsZkVXUFhEaEFsZnZFTi0xYlMtUG45NmdET0dRZHRhak5VQ2JXck45UF9TdF9HaFNCa21PZVRhSGdIWUI1dFVtYzZtWTFNZ1BwUXRBM2JKWklYYWFlY0VmdXlHRW1hVWw0T3FiUVVXeVc2VEhyZFg1SWoxUl9pVGMtc2swdw?oc=5",
-      "fuente": "Radio Santa Fe",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T09:16:12.000Z",
       "sinFoto": true
     }
   ]
