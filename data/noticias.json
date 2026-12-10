@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-09T19:22:13.262Z",
+  "revisado": "2026-12-10T08:32:02.075Z",
   "noticias": [
     {
       "titulo": "Milagro Week - El Nuevo Siglo",
@@ -539,7 +539,8 @@
       "fuente": "MinSalud",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-11-22T14:58:38.000Z"
+      "fecha": "2026-11-22T14:58:38.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Milagro Week: el mundo vuelve a poner los ojos en Colombia",
