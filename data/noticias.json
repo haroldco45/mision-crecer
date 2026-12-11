@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-11T02:30:21.957Z",
+  "revisado": "2026-12-11T18:38:25.675Z",
   "noticias": [
     {
       "titulo": "Una empresa de publicidad barranquillera entrenó al vicepresidente para la Milagro Week en NY : cobró $ 400 millones",
@@ -7,7 +7,8 @@
       "fuente": "Las2orillas",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-12-10T12:26:22.000Z"
+      "fecha": "2026-12-10T12:26:22.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Milagro Week - El Nuevo Siglo",
