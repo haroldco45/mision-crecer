@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-19T10:36:28.986Z",
+  "revisado": "2026-12-19T15:47:10.306Z",
   "noticias": [
     {
       "titulo": "Gobierno lanza paquete de medidas para eliminar trabas a proyectos estratégicos en Colombia",
@@ -161,7 +161,8 @@
       "fuente": "Msn",
       "imagen": "",
       "resumen": "El Gobierno definió en Armenia cuándo se realizará la edición europea del encuentro, que seguirá el formato de Nueva York.",
-      "fecha": "2026-12-02T17:50:00.000Z"
+      "fecha": "2026-12-02T17:50:00.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "#AEstaHora | El vicepresidente de la República, José Manuel Restrepo, y el gobernador del Quindío, Juan Miguel Galvis, participan en el encuentro iberoamericano de empresarios Misión Crecer, que se realiza en el Parque Panaca, en Quimbaya (Quindío).\n\nEl evento reúne a representantes del sector empresarial en un espacio de encuentro e intercambio.\n\n🎥 Andrés Sabogal",
