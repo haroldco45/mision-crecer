@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-20T14:18:51.033Z",
+  "revisado": "2026-12-20T18:45:05.631Z",
   "noticias": [
     {
       "titulo": "“Voy a estar en el Huila liderando la Misión Crecer Región”",
@@ -9,6 +9,14 @@
       "resumen": "",
       "fecha": "2026-12-20T10:02:26.000Z",
       "sinFoto": true
+    },
+    {
+      "titulo": "El Huila se prepara para recibir la Misión Crecer bajo el liderazgo del vicepresidente Restrepo en 2027",
+      "link": "https://ifmnoticias.com/gobierno/vicepresidente-restrepo-llevara-la-mision-crecer-al-huila-en-2027-para-buscar-pr/",
+      "fuente": "Ifmnoticias",
+      "imagen": "http://www.bing.com/th?id=ONUT.OxKAGqZBPLYzZfoddEL-KA&pid=News",
+      "resumen": "El vicepresidente José Manuel Restrepo liderará la Misión Crecer en el Huila durante 2027, buscando impulsar proyectos de agroindustria y turismo ...",
+      "fecha": "2026-12-20T06:49:00.000Z"
     },
     {
       "titulo": "Gobierno lanza paquete de medidas para eliminar trabas a proyectos estratégicos en Colombia",
@@ -1013,15 +1021,6 @@
       "imagen": "",
       "resumen": "",
       "fecha": "2026-11-19T13:15:06.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "'Milagro Week' - Zona Cero",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XTmh3UTJPeEhBazUyTDR4VjBKb2tpUzJqeDZ0NUg4RTNrSWUwa09pUThWYXF3c1dtOEpqdjJPRWtMcDdaMnJv?oc=5",
-      "fuente": "Zona Cero",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T13:11:29.000Z",
       "sinFoto": true
     }
   ]
