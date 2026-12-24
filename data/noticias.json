@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-24T16:18:54.872Z",
+  "revisado": "2026-12-24T21:25:43.543Z",
   "noticias": [
     {
       "titulo": "Exclusivo | Milagro Week: US$ 43.205 millones en anuncios y ningún contrato firmado",
@@ -7,7 +7,8 @@
       "fuente": "Minuto60",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-12-24T14:32:17.000Z"
+      "fecha": "2026-12-24T14:32:17.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Ministra Paola Holguín reveló en dónde será la próxima Milagro Week del Gobierno de la Espriella",
