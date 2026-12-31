@@ -1,13 +1,22 @@
 {
-  "revisado": "2026-12-31T12:06:52.682Z",
+  "revisado": "2026-12-31T20:07:48.581Z",
   "noticias": [
+    {
+      "titulo": "¿Quién pagó la Milagro Week? Los gastos y apoyos privados de la jornada en Nueva York",
+      "link": "https://www.minuto60.com/investigacion/los-gastos-apoyos-privados-milagro-week-nueva-york/21944",
+      "fuente": "Minuto60",
+      "imagen": "http://www.bing.com/th?id=ONUT.kLlsNjYE0d_H_eSlhsr2cg&pid=News",
+      "resumen": "Minuto60 conoció que, pese a los cuestionamientos, el gobierno De La Espriella prepara versiones en Europa, Asia y Oriente Próximo.",
+      "fecha": "2026-12-30T23:25:00.000Z"
+    },
     {
       "titulo": "El proyecto Teleférico de Salento es presentado en Milagro Week 2026 en Nueva York",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1Y4bnRkMXpWOVFralRQSTdzR21oRVdwaFdKOF9KQnBIZmpHRDN2YXlrOURzVVJKb3JjQ2NtQ2FPSVcxSExmYnZkdGhUNEdNYXBQY1l5QmFER0lOaUxQaW4xTFpFVU1HY0hNZkNJakZOSXhLSmE3Z1Z0S085bFY1SE1uYlE5eko0Y2pvU3JtXzJTRWwwLW5EOTBJUjM4ZjB6ZjhSa0tzSmlfd24wM0gyZVh5SnRoc3BON0JtNUYyTQ?oc=5",
       "fuente": "El Quindiano",
       "imagen": "",
       "resumen": "",
-      "fecha": "2026-12-30T04:40:06.000Z"
+      "fecha": "2026-12-30T04:40:06.000Z",
+      "sinFoto": true
     },
     {
       "titulo": "Exclusivo | Milagro Week: US$ 43.205 millones en anuncios y ningún contrato firmado",
@@ -1010,15 +1019,6 @@
       "imagen": "",
       "resumen": "",
       "fecha": "2026-11-19T13:45:22.000Z",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Aeropuerto de Rionegro, entre los anuncios por US$43 200 millones de la Milagro Week de Nueva York",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNck1rbXhkVGVLV01LTGliMTR4NUJLV0JoWWdGTlVjdThPTmh6S0xGLUxpendLRmdRUmRiRHRzWHprdWdVQ1MwR1QxYk1BWE5MUk5nVGM4QmFYalpPYUJ1WXZIb0dJYWJ1dFBTdFBDUEl5Mkx5dktNNm02VUUzWkZTWGpXTS03TlhKNlZzd2xMbXJsNGhlMUlrMk5XVFR3X2pUeDdrX2xGWm9RSlpDS0hFeUpkM1c0d2luZXB1R2VSNWFiWmJtelF4dg?oc=5",
-      "fuente": "MiOriente",
-      "imagen": "",
-      "resumen": "",
-      "fecha": "2026-11-19T13:39:44.000Z",
       "sinFoto": true
     }
   ]
